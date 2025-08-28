@@ -1,0 +1,2 @@
+# MYPAGE
+SIMPLE
